@@ -1,4 +1,4 @@
-# Customer Behavior Analysis using SQL, Python & Power BI
+# Customer Shopping Behavior Analysis using SQL, Python & Power BI
 
 ## Table of Contents
 
