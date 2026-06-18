@@ -165,7 +165,7 @@ Customer-Behavior-Analysis-SQL-Python-PowerBi/
 
 Add dashboard screenshots below:
 
-![Dashboard Overview](dashboard_screenshot/customer_shopping_behavior_dashboard_screenshot.png)
+![Dashboard Overview](dashboard_screenshot/customer_shopping_behavior_dashboard_screenshot_.png)
 
 ---
 
